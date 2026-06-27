@@ -1,0 +1,51 @@
+{
+  "title": {
+    "media": {
+      "url": "",
+      "caption": "",
+      "credit": ""
+    },
+    "text": {
+      "headline": "Quraner Fariwala Recovery Timeline",
+      "text": "<p>Key events in the recovery journey.</p>"
+    }
+  },
+  "events": [
+    {
+      "start_date": { "year": "2020", "month": "11", "day": "27" },
+      "text": {
+        "headline": "Incident Occurs",
+        "text": "<p>The initial event that started the recovery process.</p>"
+      },
+      "media": {
+        "url": "https://via.placeholder.com/800x400",
+        "caption": "Illustrative image",
+        "credit": "Source"
+      }
+    },
+    {
+      "start_date": { "year": "2024", "month": "6", "day": "1" },
+      "text": {
+        "headline": "First Recovery Step",
+        "text": "<p>Initial measures taken towards recovery.</p>"
+      },
+      "media": {
+        "url": "https://via.placeholder.com/800x400",
+        "caption": "Recovery efforts",
+        "credit": "Source"
+      }
+    },
+    {
+      "start_date": { "year": "2020", "month": "11", "day": "27" },
+      "text": {
+        "headline": "Major Milestone",
+        "text": "<p>Significant progress achieved in the recovery journey.</p>"
+      },
+      "media": {
+        "url": "https://via.placeholder.com/800x400",
+        "caption": "Celebrating progress",
+        "credit": "Source"
+      }
+    }
+  ]
+}
